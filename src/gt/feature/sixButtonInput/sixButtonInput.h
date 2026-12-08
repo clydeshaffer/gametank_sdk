@@ -35,6 +35,16 @@
      INPUT_MASK_SIX_BUTTON_MODE | INPUT_MASK_SIX_BUTTON_X | \
      INPUT_MASK_SIX_BUTTON_Y | INPUT_MASK_SIX_BUTTON_Z)
 
+extern unsigned char six_button_p1_enabled;
+extern unsigned char six_button_p2_enabled;
+
+/* Runs handshake detection on both ports and enables/disables extra 4 buttons */
+void handshake_six_button_inputs(void);
+
+/* Manual override helpers if you want to force-enable or disable extra buttons */
+void set_six_button_p1_enabled(unsigned char enabled);
+void set_six_button_p2_enabled(unsigned char enabled);
+
 void update_six_button_inputs(void);
 
 #endif // ENABLE_MODULE_SIXBUTTONINPUT

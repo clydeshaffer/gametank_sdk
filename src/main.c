@@ -8,6 +8,7 @@ char dx = 1, dy = 1;
 
 void main () {
     text_load_font();
+    handshake_six_button_inputs();//detects and enables 6-button functionality
     while (1) {                                     //  Run forever
         update_six_button_inputs();
         queue_clear_screen(3);
@@ -15,7 +16,7 @@ void main () {
         queue_clear_border(0);
         box_x += dx;
         box_y += dy;
-        if(box_x == 1) { 
+        if(box_x == 1) {
             dx = 1;
         } else if(box_x == 119) {
             dx = -1;
